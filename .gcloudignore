@@ -1,0 +1,15 @@
+.git
+node_modules
+dist
+.gitignore
+.dockerignore
+!Dockerfile
+!nginx.conf
+!package.json
+!package-lock.json
+!src
+!public
+!index.html
+!vite.config.js
+!eslint.config.js
+!project-nexus

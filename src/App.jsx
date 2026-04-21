@@ -1,17 +1,19 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
-import Dashboard from './pages/Dashboard';
-import CrowdFlow from './pages/CrowdFlow';
-import Guidance from './pages/Guidance';
+import ElectionHub from './pages/ElectionHub';
+import ElectionProcess from './pages/ElectionProcess';
+import ElectionTimeline from './pages/ElectionTimeline';
+import ElectionFAQ from './pages/ElectionFAQ';
 
 function App() {
   return (
     <Routes>
       <Route path="/" element={<Layout />}>
-        <Route index element={<Dashboard />} />
-        <Route path="crowd-flow" element={<CrowdFlow />} />
-        <Route path="guidance" element={<Guidance />} />
+        <Route index element={<ElectionHub />} />
+        <Route path="process" element={<ElectionProcess />} />
+        <Route path="timeline" element={<ElectionTimeline />} />
+        <Route path="faq" element={<ElectionFAQ />} />
       </Route>
     </Routes>
   );

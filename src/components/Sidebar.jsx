@@ -1,19 +1,20 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { LayoutDashboard, Users, Compass, ShieldAlert, Settings } from 'lucide-react';
+import { LayoutDashboard, CheckSquare, Calendar, HelpCircle, ShieldAlert, Settings } from 'lucide-react';
 
 const Sidebar = () => {
   const navItems = [
-    { path: '/', icon: <LayoutDashboard size={20} />, label: 'Sentinel Dashboard' },
-    { path: '/crowd-flow', icon: <Users size={20} />, label: 'Choreography' },
-    { path: '/guidance', icon: <Compass size={20} />, label: 'Holographic Guidance' },
+    { path: '/', icon: <LayoutDashboard size={20} />, label: 'Command Center' },
+    { path: '/process', icon: <CheckSquare size={20} />, label: 'Election Process' },
+    { path: '/timeline', icon: <Calendar size={20} />, label: 'Timeline & Dates' },
+    { path: '/faq', icon: <HelpCircle size={20} />, label: 'Information DB' },
   ];
 
   return (
     <aside className="glass-panel" style={{ width: '280px', height: 'calc(100vh - 2rem)', margin: '1rem', display: 'flex', flexDirection: 'column' }}>
       <div style={{ padding: '2rem', textAlign: 'center' }}>
-        <h1 className="glow-text text-cyan" style={{ fontSize: '1.5rem', fontWeight: 800, letterSpacing: '4px' }}>PROJECT NEXUS</h1>
-        <p className="text-mono" style={{ fontSize: '0.7rem', opacity: 0.6, marginTop: '0.5rem' }}>EVENT ECOSYSTEM v2.6</p>
+        <h1 className="glow-text text-cyan" style={{ fontSize: '1.2rem', fontWeight: 800, letterSpacing: '2px' }}>GAME CHANGER</h1>
+        <p className="text-mono" style={{ fontSize: '0.7rem', opacity: 0.6, marginTop: '0.5rem' }}>AI ELECTION ASSISTANT</p>
       </div>
       
       <nav style={{ flexGrow: 1, padding: '1rem' }}>
